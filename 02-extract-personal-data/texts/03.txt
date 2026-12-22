@@ -1,0 +1,6 @@
+Customer: My new sofa is scheduled for Thursday. The truck can't fit into our street, though.
+Representative: Thanks for letting us know. Where should the driver park?
+Customer: At the back of 17 Willowmere Road, Apt 5, Fernhollow, CA 90000. There's a loading area next to the bike racks.
+Representative: Got it. Is there an elevator, or will the crew carry it up the stairs?
+Customer: There's a service elevator. The code for the back gate is 4471.
+Representative: I've added the parking spot and the gate code to the delivery notes.

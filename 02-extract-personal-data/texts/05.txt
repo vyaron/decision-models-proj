@@ -1,0 +1,6 @@
+Customer: I tried to change the email address on my account, but the new one doesn't save.
+Representative: Do you see an error message when you press Save?
+Customer: No, the page just reloads and shows the old address again.
+Representative: For security, we send a confirmation link to the new address first. The change only takes effect after you click it.
+Customer: Oh, I didn't know that. I'll check that inbox.
+Representative: The link is valid for 24 hours. If it doesn't arrive, look in the spam folder.

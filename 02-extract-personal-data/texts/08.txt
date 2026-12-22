@@ -1,0 +1,6 @@
+Customer: I'd like to confirm my hotel booking for next weekend.
+Representative: Of course. What name is the reservation under?
+Customer: Tomás Herrera. I paid with my card, 4111 1111 1111 1111, expiry 08/28.
+Representative: Thank you. I see two nights in a double room, arriving Friday.
+Customer: Can I add breakfast for both mornings?
+Representative: Yes, I've added it. The charge will be made at check-in.

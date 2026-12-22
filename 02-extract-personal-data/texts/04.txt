@@ -1,0 +1,6 @@
+Customer: My smartwatch stopped syncing steps with the app on my phone.
+Representative: When did it last sync successfully?
+Customer: Two days ago, right after the app updated.
+Representative: The update sometimes turns off background refresh. Can you check the app's settings on your phone?
+Customer: You're right, it was switched off. I turned it back on.
+Representative: Great. Open the app once and keep the watch close. The missing steps should appear within a minute.

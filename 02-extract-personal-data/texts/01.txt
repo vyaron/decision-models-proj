@@ -1,0 +1,6 @@
+Customer: I bought a case for my new phone, but the camera hole doesn't line up with the lenses.
+Representative: Which phone and which case model did you get?
+Customer: The phone is the newest Pro, and the box says the case is for the Pro Max.
+Representative: That explains it. The Pro Max is a little taller, so the cutout sits too low.
+Customer: Can I swap it even though I already opened the package?
+Representative: Yes. Bring it back with the receipt within 14 days and we'll exchange it for the right size.

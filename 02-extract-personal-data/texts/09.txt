@@ -1,0 +1,6 @@
+Customer: I want to send a birthday gift directly to my mother instead of to my own address.
+Representative: No problem. Who should we address the package to?
+Customer: Ruth Adler, 9 Cedar Hill Drive, Maplestone, TX 75000.
+Representative: Thanks. Would you like us to leave the price off the packing slip?
+Customer: Yes, please. And can you add a short card that says "Happy birthday, Mom"?
+Representative: Done. The package will arrive in time for the weekend.

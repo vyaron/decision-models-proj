@@ -1,0 +1,6 @@
+Customer: My espresso machine has started making the coffee taste bitter.
+Representative: How long has it been since you last descaled it?
+Customer: Honestly, I've never done it. I've had it for about a year.
+Representative: That's probably the reason. Mineral buildup affects both the temperature and the taste.
+Customer: Do I need a special product?
+Representative: Any descaler made for espresso machines works. Run it through, then rinse with two full tanks of clean water.

@@ -1,0 +1,6 @@
+Customer: I keep getting your weekly newsletter even though I unsubscribed last month.
+Representative: Sorry about that. Which email address is receiving it?
+Customer: daniel.ortiz@example.com. It comes every Tuesday morning.
+Representative: I see two subscriptions on that address. The unsubscribe link only removed one of them.
+Customer: Can you remove both?
+Representative: Done. You might get one more email this week, and after that they will stop.

@@ -1,0 +1,6 @@
+Customer: My laptop has been at your repair center for a week. Is there any news?
+Representative: The technician needs your approval before replacing the keyboard. Shall I ask them to call you?
+Customer: Yes, please. My number is (415) 555-0193.
+Representative: When is a good time to reach you?
+Customer: Any time before noon. I'm in meetings all afternoon.
+Representative: I've asked the technician to call you tomorrow morning.

@@ -1,0 +1,6 @@
+Customer: The running shoes I ordered are half a size too small.
+Representative: Sorry to hear that. Have you worn them outside?
+Customer: Only around the apartment, to try them on.
+Representative: Then you can exchange them for free. Do you want the same model in the next size up?
+Customer: Yes, the same color too, if you have it.
+Representative: We have it in stock. Print the return label from your order page and we'll ship the new pair as soon as the old one is scanned.
